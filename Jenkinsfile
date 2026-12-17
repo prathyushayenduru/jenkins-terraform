@@ -23,7 +23,7 @@ pipeline {
       }
        stage ('print') {
         steps {
-           ls -l
+           sh 'ls -l'
         }
      }
     }
